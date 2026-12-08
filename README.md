@@ -1,9 +1,9 @@
 # Hi, I'm Milind 👋
 
 - 🎓 B.Tech Civil Engineering at MANIT Bhopal (2025–29)
-- 🤖 I build and deploy end-to-end ML projects across computer vision, NLP and LLM retrieval, and I care about evaluating them honestly
+- 🤖 I build and deploy end-to-end ML and backend projects, and I care about evaluating them honestly
 - 📊 Comfortable with SQL, Power BI and Tableau for analytics work
-- 🎯 Open to **ML / data science / data analyst internships**
+- 🎯 Open to **ML / data science / data analyst / backend internships**
 - 📫 milindsingh316@gmail.com · [LinkedIn](https://www.linkedin.com/in/milind-kumar-singh-a84173382)
 
 ---
@@ -12,16 +12,22 @@
 
 | Project | What it does | Key result | Links |
 |---|---|---|---|
-| **BidSense** | Question answering over real e-procurement tender PDFs (including scanned pages) with hybrid retrieval and a 16-question eval set | Auto-scored answers improved from 8/16 to 13/16 correct with 0 wrong via top-10 retrieval, neighbouring chunks and query rewriting | [Code](https://github.com/Milind2805/Tender_RAG) . [Live Demo](https://tenderrag-kfh9jgdadjg9jgyasb6dtz.streamlit.app/) |
-| **CrackSense** | EfficientNet-B0 crack classifier on SDNET2018, plus a U-Net that measures crack width | Classifier test PR-AUC 0.89 (split by source photo to avoid leakage); U-Net F1 0.82; documented where it fails on unseen surfaces and wide cracks | [Code](https://github.com/Milind2805/crack-detection-sdnet) · [Live demo](https://crack-detection-sdnet-5s6om7brys8vlu2ywnmvbr.streamlit.app) |
-| **ReviewPulse** | Fine-tuned DistilBERT for 3-class sentiment on ~48k reviews | Macro F1 0.73 vs 0.68 for TF-IDF + LogReg baseline; calibrated with temperature scaling; error analysis included | [Code](https://github.com/Milind2805/clothing-review-sentiment) · [Live app](https://clothing-review-sentiment-vbmtdxdk4tbmnskqvahtgp.streamlit.app) · [Model](https://huggingface.co/MilindSingh316/distilbert-clothing-review-sentiment) |
-| **ApexPredict** | XGBoost + SHAP, with a race simulator and Monte Carlo season projections, served by a FastAPI backend (Render) and a separate frontend (Vercel) | Live F1 World Championship standings from the Jolpica API and Auto fetching of weather and next race data | [Code](https://github.com/Milind2805/f1-race-winner-predictor-app) · [Live app](https://f1-race-winner-predictor-app-fronte.vercel.app) |
+| **QueueForge** | Job queue written from scratch in C++17: TCP broker, workers, priorities, retries and a write-ahead log | Recovers jobs after `kill -9`; about 2,460 durable submits/s with group commit (16 producers, 16 workers, one laptop) | [Code](https://github.com/Milind2805/QueueForge) |
+| **PitWall** | Replays real F1 races over WebSocket with lap-by-lap win probabilities, using QueueForge for prediction jobs | Log loss 0.78 vs 1.61 for a hand-written baseline, cross-validated by race over 46 races | [Code](https://github.com/Milind2805/Pitwall) |
+| **CrackSense** | EfficientNet-B0 concrete crack classifier on SDNET2018 | Test PR-AUC 0.89, split by source photo to avoid leakage; documented failures on unseen surfaces | [Code](https://github.com/Milind2805/CrackSense) · [Live demo](https://crack-detection-sdnet-5s6om7brys8vlu2ywnmvbr.streamlit.app) |
+| **BidSense** | Question answering with page citations over real e-procurement tender PDFs, including scanned pages | Correct answers up from 8/16 to 13/16 with 0 wrong (small set, also used for tuning) | [Code](https://github.com/Milind2805/BidSense) · [Live demo](https://tenderrag-kfh9jgdadjg9jgyasb6dtz.streamlit.app/) |
+| **ApexPredict** | F1 race winner probabilities from logistic regression, with a race simulator and season projections (FastAPI + Vercel) | Picked 60.0% of winners vs 57.4% for the pole sitter over 115 held-out races (2022–26) | [Code](https://github.com/Milind2805/ApexPredict) · [Live app](https://apexpredict-app-fronte.vercel.app) |
+| **ReviewPulse** | Fine-tuned DistilBERT for 3-class sentiment on about 48k clothing reviews | Macro F1 0.72 vs 0.68 for TF-IDF + logistic regression, with error analysis | [Code](https://github.com/Milind2805/ReviewPulse) · [Live app](https://clothing-review-sentiment-vbmtdxdk4tbmnskqvahtgp.streamlit.app) · [Model](https://huggingface.co/MilindSingh316/distilbert-clothing-review-sentiment) |
+
+## 🌐 Built for students
+
+**[MANIT Civil Portal](https://manit-civil-portal.vercel.app)**: past papers, notes and topic-wise revision for Civil Engineering students, with moderated uploads. Next.js, Supabase and Gemini. [Code](https://github.com/Milind2805/manit-civil-portal)
 
 ## 📈 Analytics projects
 
-- **[India Infrastructure Overruns](https://github.com/Milind2805/India-Infra-Overruns_Analysis)**: SQL + Power BI analysis of central sector project cost and time overruns from MoSPI data
-- **[Olist Customer Retention Analysis](https://github.com/Milind2805/olist-retention-analysis)**: An end-to-end analytics project framed as a consulting case, using the public Olist dataset (2016-2018). It covers data cleaning, cohort analysis and a Power BI dashboard, and ends with a sized, evidence-backed recommendation.
-- 
+- **[India Infrastructure Overruns](https://github.com/Milind2805/OverrunLens)**: SQL + Power BI analysis of central sector project cost and time overruns from MoSPI data
+- **[Olist Customer Retention Analysis](https://github.com/Milind2805/olist-retention-analysis)**: data cleaning, cohort analysis and a Power BI dashboard, ending in a sized recommendation
+
 <details>
 <summary>Earlier projects</summary>
 
@@ -34,18 +40,14 @@
 
 ## 🛠️ Tech stack
 
-**Languages:** Python · C++ · SQL (PostgreSQL, SQLite)
+**Languages:** Python · C++ · SQL (PostgreSQL, SQLite) · TypeScript
 
 **ML:** scikit-learn · XGBoost · PyTorch · TensorFlow/Keras · Hugging Face Transformers · SHAP
 
 **Data and BI:** pandas · NumPy · Power BI · Tableau · Excel
 
-**Deployment:** Streamlit · FastAPI · Docker · GitHub Actions · Render · Vercel
+**Web and deployment:** FastAPI · Next.js · Supabase · Streamlit · Docker · GitHub Actions · Render · Vercel
 
 ## 🧩 Problem solving
 
-LeetCode: 300+ problems solved in C++ · Max Contest Rating 1,670 
-## 📫 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/milind-kumar-singh-a84173382?utm_source=share_via&utm_content=profile&utm_medium=member_android)
-
+LeetCode: 300+ problems solved in C++ · Max contest rating 1,670
