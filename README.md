@@ -33,8 +33,6 @@
 
 - [BTC Price Predictor](https://github.com/Milind2805/btc-price-predictor): LSTM on 2018–2024 data
 - [Data Professional Survey Dashboard](https://github.com/Milind2805/Data-Professional-Survey-Dashboard): BI dashboard on survey data
-- [Heart Disease Predictor](https://github.com/Milind2805/heart-disease-streamlit)
-- [Spam Classifier](https://github.com/Milind2805/spam-classifier-streamlit)
 
 </details>
 
