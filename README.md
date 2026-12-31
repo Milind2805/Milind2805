@@ -25,7 +25,7 @@
 
 ## 📈 Analytics projects
 
-- **[InfraWatch India](https://github.com/Milind2805/OverrunLens)**: SQL + Power BI analysis of cost and time overruns on 1,720 central sector projects, built from a MoSPI PDF report
+- **[OverrunLens](https://github.com/Milind2805/OverrunLens)**: SQL + Power BI analysis of cost and time overruns on 1,720 central sector projects, built from a MoSPI PDF report
 - **[RetainIQ](https://github.com/Milind2805/olist-retention-analysis)**: Olist customer retention analysis with SQL, cohort analysis, significance tests and a Power BI dashboard, ending in a sized recommendation
 
 <details>
