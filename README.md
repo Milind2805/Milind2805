@@ -48,4 +48,4 @@
 
 ## 🧩 Problem solving
 
-LeetCode: 438 problems solved in C++ · contest rating 1,559 (peak 1,670)
+LeetCode: 400+ problems solved in C++ · contest rating 1,555 (peak 1,670)
